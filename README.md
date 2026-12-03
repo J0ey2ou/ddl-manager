@@ -1,5 +1,9 @@
 # DDL Manager · 我的 DDL
 
+> 感谢用户楮知白的使用与建议，已修复上述问题；
+
+2026-12-03 已修复工作台新建任务和类别选择，优化投入明细滚动、窗口尺寸记忆及各皮肤的圆角卡片。[Bug 修复说明](RELEASE_NOTES.md#bug-修复2026-12-03)
+
 ## 当前版本 · v5.1.2 · 2026年11月22日
 
 从右侧「常用工具 → 今日日记」打开今天的记录。月历中点「写日记」可补写指定日期，点「看日记」可查看和编辑；日视图也能打开当天的日记。每个本地账号每天保存一篇。
@@ -51,16 +55,16 @@
 
 ## 下载与安装
 
-### [⬇ 下载安装包（推荐）](https://github.com/J0ey2ou/ddl-manager/releases/download/v5.1.2/DDLManager-v5.1.2-Setup-x64.exe)
+### [⬇ 下载安装包（推荐）](https://github.com/J0ey2ou/ddl-manager/releases/download/v5.1.2/DDLManager-v5.1.2-bugfix-20261203-Setup-x64.exe)
 
-[下载便携版 ZIP](https://github.com/J0ey2ou/ddl-manager/releases/download/v5.1.2/DDLManager-v5.1.2-windows-x64.zip) · [查看全部版本](https://github.com/J0ey2ou/ddl-manager/releases)
+[下载便携版 ZIP](https://github.com/J0ey2ou/ddl-manager/releases/download/v5.1.2/DDLManager-v5.1.2-bugfix-20261203-windows-x64.zip) · [查看全部版本](https://github.com/J0ey2ou/ddl-manager/releases)
 
 推荐安装包内置 WebView2 完整离线安装器，下载后双击安装。
 
 | 下载文件 | 适合使用方式 |
 | --- | --- |
-| [**DDLManager-v5.1.2-Setup-x64.exe**](https://github.com/J0ey2ou/ddl-manager/releases/download/v5.1.2/DDLManager-v5.1.2-Setup-x64.exe) | 推荐。一体化安装包，内置微软 WebView2 完整离线安装器 |
-| [**DDLManager-v5.1.2-windows-x64.zip**](https://github.com/J0ey2ou/ddl-manager/releases/download/v5.1.2/DDLManager-v5.1.2-windows-x64.zip) | 已有 WebView2 的电脑，完整解压后直接运行 |
+| [**DDLManager-v5.1.2-bugfix-20261203-Setup-x64.exe**](https://github.com/J0ey2ou/ddl-manager/releases/download/v5.1.2/DDLManager-v5.1.2-bugfix-20261203-Setup-x64.exe) | 推荐。一体化安装包，内置微软 WebView2 完整离线安装器 |
+| [**DDLManager-v5.1.2-bugfix-20261203-windows-x64.zip**](https://github.com/J0ey2ou/ddl-manager/releases/download/v5.1.2/DDLManager-v5.1.2-bugfix-20261203-windows-x64.zip) | 已有 WebView2 的电脑，完整解压后直接运行 |
 
 1. 下载 Setup，双击安装。**C 盘、D 盘、E 盘均支持**，选择可写目录即可；默认使用当前用户的本地应用目录。
 2. 缺少 WebView2 时，安装程序会自动安装内置运行时，无需额外查找下载。

@@ -47,16 +47,16 @@ Exit the app from the tray and back up your `data` folder before upgrading. Keep
 
 ## Download and installation
 
-### [Download the installer (recommended)](https://github.com/J0ey2ou/ddl-manager/releases/download/v5.1.2/DDLManager-v5.1.2-Setup-x64.exe)
+### [Download the installer (recommended)](https://github.com/J0ey2ou/ddl-manager/releases/download/v5.1.2/DDLManager-v5.1.2-bugfix-20261203-Setup-x64.exe)
 
-[Download the portable ZIP](https://github.com/J0ey2ou/ddl-manager/releases/download/v5.1.2/DDLManager-v5.1.2-windows-x64.zip) · [All releases](https://github.com/J0ey2ou/ddl-manager/releases)
+[Download the portable ZIP](https://github.com/J0ey2ou/ddl-manager/releases/download/v5.1.2/DDLManager-v5.1.2-bugfix-20261203-windows-x64.zip) · [All releases](https://github.com/J0ey2ou/ddl-manager/releases)
 
 The recommended installer includes the full offline WebView2 installer. Download it, then double-click to install.
 
 | File | When to use it |
 | --- | --- |
-| [**DDLManager-v5.1.2-Setup-x64.exe**](https://github.com/J0ey2ou/ddl-manager/releases/download/v5.1.2/DDLManager-v5.1.2-Setup-x64.exe) | Recommended. Includes the full Microsoft WebView2 offline installer. |
-| [**DDLManager-v5.1.2-windows-x64.zip**](https://github.com/J0ey2ou/ddl-manager/releases/download/v5.1.2/DDLManager-v5.1.2-windows-x64.zip) | For computers with WebView2 installed. Extract the entire archive before running the app. |
+| [**DDLManager-v5.1.2-bugfix-20261203-Setup-x64.exe**](https://github.com/J0ey2ou/ddl-manager/releases/download/v5.1.2/DDLManager-v5.1.2-bugfix-20261203-Setup-x64.exe) | Recommended. Includes the full Microsoft WebView2 offline installer. |
+| [**DDLManager-v5.1.2-bugfix-20261203-windows-x64.zip**](https://github.com/J0ey2ou/ddl-manager/releases/download/v5.1.2/DDLManager-v5.1.2-bugfix-20261203-windows-x64.zip) | For computers with WebView2 installed. Extract the entire archive before running the app. |
 
 1. Download and run the Setup file. Choose a writable folder on any supported drive. The default location is within the current Windows user's local application directory.
 2. If WebView2 is missing, Setup installs the bundled runtime automatically.
